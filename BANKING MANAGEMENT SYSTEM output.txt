@@ -1,0 +1,13 @@
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Deposit Money
+3. Withdraw Money
+4. Check Balance
+5. Transaction History
+6. Exit
+
+Enter your choice: 1
+Enter Account Number: 101
+Enter Account Holder Name: Janani
+Enter Initial Balance: 5000
+Account created successfully.
